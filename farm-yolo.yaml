@@ -1,0 +1,13 @@
+# Chemin racine vers le dossier qui contient les images
+path: farm_animals_database
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+    0: chevre
+    1: cochon
+    2: mouton
+    3: poulet
+    4: vache
